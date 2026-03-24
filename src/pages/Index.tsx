@@ -14,10 +14,7 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="section-container flex items-center justify-between h-16 md:h-20">
         <a href="#" className="flex items-center gap-3">
-          <img src={fbvpLogo} alt="FBVP Partners" className="h-10 logo-invert" />
-          <span className="text-foreground font-sans text-sm font-semibold tracking-[0.2em] uppercase">
-            FBVP Partners
-          </span>
+          <img src={fbvpLogo} alt="FBVP Partners" className="h-12 md:h-14 logo-invert object-contain" />
         </a>
 
         <nav className="hidden md:flex items-center gap-8">
@@ -76,12 +73,12 @@ const Hero = () => (
     <div className="section-container py-24 md:py-32">
       <div className="max-w-3xl">
         <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-medium leading-[1.1] tracking-tight mb-8">
-          Aligning Interests.
+          Connecting Capital
           <br />
-          Bridging the Gap.
+          to Sustainable Supply.
         </h1>
-        <p className="text-muted-foreground text-base md:text-lg leading-relaxed max-w-2xl mb-12">
-          The world runs on commodities. Yet, a vast gulf exists between the communities that produce them and the markets that consume them. FBVP Partners exists to bridge that gap. We navigate complex capital markets and institutional intermediaries to align the interests of all stakeholders.
+        <p className="text-muted-foreground text-base md:text-lg leading-[1.8] max-w-2xl mb-12">
+          The global economy relies on physical commodities, but the distance between extraction and consumption has never been wider. We help to close this divide. FBVP helps those on the ground navigate institutional capital and intermediaries, align interests and help to ensure that maximising commercial value also ensures protection for the communities and ecosystems that support these global markets.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <a href="#register" className="btn-primary text-center">Speak to Us</a>
@@ -111,25 +108,25 @@ const Ecosystem = () => (
     <div className="section-container py-24 md:py-32">
       <p className="text-muted-foreground text-xs tracking-[0.3em] uppercase mb-4">Our Bedrock</p>
       <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-medium mb-6">
-        Driven by Alignment.
+        Aligned Interests.
       </h2>
-      <p className="text-muted-foreground text-base md:text-lg leading-relaxed max-w-2xl mb-16">
-        Our relationships are the absolute core of our business. We do not operate in silos. We seamlessly integrate with our clients and an elite network of partners.
+      <p className="text-muted-foreground text-base md:text-lg leading-[1.8] max-w-2xl mb-16">
+        Our relationships are at the core of our business. We do not operate in silos. We integrate operational and commercial processes that ensure the interests of our clients and our elite network of partners are always aligned.
       </p>
 
       <div className="grid md:grid-cols-2 gap-px bg-border">
         <div className="bg-background p-8 md:p-12">
           <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-4">01</p>
           <h3 className="font-serif text-2xl md:text-3xl font-medium mb-6">Our Clients</h3>
-          <p className="text-muted-foreground leading-relaxed">
-            We act as the lead process administrator for producers and entrepreneurs, engineering bespoke structural and capital solutions for their buy-side or sell-side needs.
+          <p className="text-muted-foreground leading-[1.8]">
+            Working with our partners, we act as consultants, advisors, and administrators for our clients' entrepreneurial activities, engineering bespoke structures and capital solutions for their buy and sell-side needs.
           </p>
         </div>
         <div className="bg-background p-8 md:p-12">
           <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-4">02</p>
           <h3 className="font-serif text-2xl md:text-3xl font-medium mb-6">Our Partners</h3>
-          <p className="text-muted-foreground leading-relaxed">
-            We partner closely with regulated intermediaries, professional advisors, and financial service providers to assemble the exact execution architecture required for flawless delivery.
+          <p className="text-muted-foreground leading-[1.8]">
+            We partner closely with regulated intermediaries, professional advisors, and financial service providers to assemble the right team for the transaction.
           </p>
         </div>
       </div>
@@ -209,8 +206,7 @@ const Footer = () => {
 
       {/* Partners & Address */}
       <div className="border-t border-border">
-        <div className="section-container py-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <p className="text-muted-foreground text-sm">London, United Kingdom</p>
+        <div className="section-container py-10 text-center">
           <p className="text-muted-foreground text-xs tracking-[0.15em] uppercase">Process. Integrity. Delivery.</p>
         </div>
       </div>
@@ -221,7 +217,8 @@ const Footer = () => {
           <p className="text-muted-foreground/60 text-[11px] leading-relaxed max-w-4xl">
             <span className="font-medium">Regulatory Disclaimer:</span> FBVP Partners provides commercial advisory and process administration services relating strictly to physical commodities intended for commercial purposes and physical delivery. FBVP Partners does not provide regulated financial advice, nor does it conduct regulated activities under the Financial Conduct Authority (FCA) or equivalent global regulators. All capital markets orchestration is conducted alongside properly regulated intermediaries.
           </p>
-          <p className="text-muted-foreground/40 text-[11px] mt-4">© 2026 FBVP Partners. All rights reserved.</p>
+          <p className="text-muted-foreground/50 text-[11px] mt-6">Unit 1, 22 Hatton Wall, London, EC1N 8JH</p>
+          <p className="text-muted-foreground/40 text-[11px] mt-2">© 2026 FBVP Partners. All rights reserved.</p>
         </div>
       </div>
     </footer>
