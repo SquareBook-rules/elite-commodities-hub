@@ -84,7 +84,7 @@ const Hero = () => (
           The world runs on commodities. Yet, a vast gulf exists between the communities that produce them and the markets that consume them. FBVP Partners exists to bridge that gap. We navigate complex capital markets and institutional intermediaries to align the interests of all stakeholders.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
-          <a href="#register" className="btn-primary text-center">Discuss a Mandate</a>
+          <a href="#register" className="btn-primary text-center">Speak to Us</a>
           <a href="#register" className="btn-outline text-center">Register for London (Nov 2026)</a>
         </div>
       </div>
