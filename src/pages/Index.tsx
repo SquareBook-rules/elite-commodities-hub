@@ -108,10 +108,10 @@ const Ecosystem = () => (
     <div className="section-container py-24 md:py-32">
       <p className="text-muted-foreground text-xs tracking-[0.3em] uppercase mb-4">Our Bedrock</p>
       <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-medium mb-6">
-        Driven by Alignment.
+        Aligned Interests.
       </h2>
-      <p className="text-muted-foreground text-base md:text-lg leading-relaxed max-w-2xl mb-16">
-        Our relationships are the absolute core of our business. We do not operate in silos. We seamlessly integrate with our clients and an elite network of partners.
+      <p className="text-muted-foreground text-base md:text-lg leading-[1.8] max-w-2xl mb-16">
+        Our relationships are at the core of our business. We do not operate in silos. We integrate operational and commercial processes that ensure the interests of our clients and our elite network of partners are always aligned.
       </p>
 
       <div className="grid md:grid-cols-2 gap-px bg-border">
