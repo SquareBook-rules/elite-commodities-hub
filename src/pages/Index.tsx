@@ -73,12 +73,12 @@ const Hero = () => (
     <div className="section-container py-24 md:py-32">
       <div className="max-w-3xl">
         <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-medium leading-[1.1] tracking-tight mb-8">
-          Aligning Interests.
+          Connecting Capital
           <br />
-          Bridging the Gap.
+          to Sustainable Supply.
         </h1>
-        <p className="text-muted-foreground text-base md:text-lg leading-relaxed max-w-2xl mb-12">
-          The world runs on commodities. Yet, a vast gulf exists between the communities that produce them and the markets that consume them. FBVP Partners exists to bridge that gap. We navigate complex capital markets and institutional intermediaries to align the interests of all stakeholders.
+        <p className="text-muted-foreground text-base md:text-lg leading-[1.8] max-w-2xl mb-12">
+          The global economy relies on physical commodities, but the distance between extraction and consumption has never been wider. We help to close this divide. FBVP helps those on the ground navigate institutional capital and intermediaries, align interests and help to ensure that maximising commercial value also ensures protection for the communities and ecosystems that support these global markets.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <a href="#register" className="btn-primary text-center">Speak to Us</a>
