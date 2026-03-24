@@ -125,8 +125,8 @@ const Ecosystem = () => (
         <div className="bg-background p-8 md:p-12">
           <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-4">02</p>
           <h3 className="font-serif text-2xl md:text-3xl font-medium mb-6">Our Partners</h3>
-          <p className="text-muted-foreground leading-relaxed">
-            We partner closely with regulated intermediaries, professional advisors, and financial service providers to assemble the exact execution architecture required for flawless delivery.
+          <p className="text-muted-foreground leading-[1.8]">
+            We partner closely with regulated intermediaries, professional advisors, and financial service providers to assemble the right team for the transaction.
           </p>
         </div>
       </div>
