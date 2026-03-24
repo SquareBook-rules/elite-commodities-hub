@@ -206,8 +206,7 @@ const Footer = () => {
 
       {/* Partners & Address */}
       <div className="border-t border-border">
-        <div className="section-container py-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <p className="text-muted-foreground text-sm">London, United Kingdom</p>
+        <div className="section-container py-10 text-center">
           <p className="text-muted-foreground text-xs tracking-[0.15em] uppercase">Process. Integrity. Delivery.</p>
         </div>
       </div>
