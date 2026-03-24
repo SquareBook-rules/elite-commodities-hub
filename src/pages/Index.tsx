@@ -217,7 +217,8 @@ const Footer = () => {
           <p className="text-muted-foreground/60 text-[11px] leading-relaxed max-w-4xl">
             <span className="font-medium">Regulatory Disclaimer:</span> FBVP Partners provides commercial advisory and process administration services relating strictly to physical commodities intended for commercial purposes and physical delivery. FBVP Partners does not provide regulated financial advice, nor does it conduct regulated activities under the Financial Conduct Authority (FCA) or equivalent global regulators. All capital markets orchestration is conducted alongside properly regulated intermediaries.
           </p>
-          <p className="text-muted-foreground/40 text-[11px] mt-4">© 2026 FBVP Partners. All rights reserved.</p>
+          <p className="text-muted-foreground/50 text-[11px] mt-6">Unit 1, 22 Hatton Wall, London, EC1N 8JH</p>
+          <p className="text-muted-foreground/40 text-[11px] mt-2">© 2026 FBVP Partners. All rights reserved.</p>
         </div>
       </div>
     </footer>
