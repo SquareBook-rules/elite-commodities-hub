@@ -14,10 +14,7 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="section-container flex items-center justify-between h-16 md:h-20">
         <a href="#" className="flex items-center gap-3">
-          <img src={fbvpLogo} alt="FBVP Partners" className="h-10 logo-invert" />
-          <span className="text-foreground font-sans text-sm font-semibold tracking-[0.2em] uppercase">
-            FBVP Partners
-          </span>
+          <img src={fbvpLogo} alt="FBVP Partners" className="h-12 md:h-14 logo-invert object-contain" />
         </a>
 
         <nav className="hidden md:flex items-center gap-8">
