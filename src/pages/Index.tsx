@@ -118,8 +118,8 @@ const Ecosystem = () => (
         <div className="bg-background p-8 md:p-12">
           <p className="text-xs tracking-[0.3em] uppercase text-muted-foreground mb-4">01</p>
           <h3 className="font-serif text-2xl md:text-3xl font-medium mb-6">Our Clients</h3>
-          <p className="text-muted-foreground leading-relaxed">
-            We act as the lead process administrator for producers and entrepreneurs, engineering bespoke structural and capital solutions for their buy-side or sell-side needs.
+          <p className="text-muted-foreground leading-[1.8]">
+            Working with our partners, we act as consultants, advisors, and administrators for our clients' entrepreneurial activities, engineering bespoke structures and capital solutions for their buy and sell-side needs.
           </p>
         </div>
         <div className="bg-background p-8 md:p-12">
