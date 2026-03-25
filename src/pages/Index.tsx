@@ -1,5 +1,7 @@
 import { useState } from "react";
 import fbvpLogo from "@/assets/fbvp-logo.png";
+import { supabase } from "@/integrations/supabase/client";
+import { useToast } from "@/hooks/use-toast";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
