@@ -178,6 +178,25 @@ const Standards = () => {
 
 const Footer = () => {
   const [email, setEmail] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const handleRegister = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitting(true);
+    try {
+      const { error } = await supabase
+        .from("event_registrations")
+        .insert({ email: email.trim() });
+      if (error) throw error;
+      toast({ title: "Registered!", description: "We'll be in touch with event details." });
+      setEmail("");
+    } catch {
+      toast({ title: "Something went wrong", description: "Please try again.", variant: "destructive" });
+    } finally {
+      setSubmitting(false);
+    }
+  };
 
   return (
     <footer className="border-t border-border">
@@ -191,7 +210,7 @@ const Footer = () => {
           Register your interest to hear more about our upcoming physical commodities networking and strategy event.
         </p>
         <form
-          onSubmit={(e) => { e.preventDefault(); setEmail(""); }}
+          onSubmit={handleRegister}
           className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
         >
           <input
@@ -202,7 +221,9 @@ const Footer = () => {
             className="flex-1 bg-secondary border border-border px-5 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-foreground/30 transition-colors"
             required
           />
-          <button type="submit" className="btn-primary">Register</button>
+          <button type="submit" className="btn-primary" disabled={submitting}>
+            {submitting ? "Registering..." : "Register"}
+          </button>
         </form>
       </div>
 
