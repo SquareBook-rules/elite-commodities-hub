@@ -256,6 +256,7 @@ const Index = () => (
     <Mission />
     <Ecosystem />
     <Standards />
+    <ContactForm />
     <Footer />
   </div>
 );
