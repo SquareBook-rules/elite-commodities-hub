@@ -84,7 +84,7 @@ const Hero = () => (
           The global economy relies on physical commodities, but the distance between extraction and consumption has never been wider. We help to close this divide. FBVP helps those on the ground navigate institutional capital and intermediaries, align interests and help to ensure that maximising commercial value also ensures protection for the communities and ecosystems that support these global markets.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
-          <a href="#register" className="btn-primary text-center">Speak to Us</a>
+          <a href="#contact" className="btn-primary text-center">Speak to Us</a>
           <a href="#register" className="btn-outline text-center">Register for London (Nov 2026)</a>
         </div>
       </div>
